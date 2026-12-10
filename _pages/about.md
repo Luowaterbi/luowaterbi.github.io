@@ -110,7 +110,7 @@ We are actively recruiting <span style="color: #e65100; font-weight: bold;">rese
 # 💻 Experience
 - *2026.04 - now*, **Researcher** (previously Top Talent Intern), [MiniMax](https://www.minimax.io/), China.
   - **Research Focus**: Cyber Coder & Cyber RL for next-generation SWE/Security agents.
-  - **Key Contributions**: Built scalable, verifiable pipelines for vulnerability-repair and PoC-generation environments, and developed end-to-end agentic RL pipelines in collaboration with cybersecurity experts across offensive and defensive security tasks (including penetration testing, vulnerability discovery, and security log localization), plus a unified multi-source vulnerability workflow supporting model training and evaluation.
+  - **Key Contributions**: Built scalable, verifiable pipelines for vulnerability-repair and PoC-generation environments, plus a unified multi-source vulnerability workflow supporting model training and evaluation. Collaborated with cybersecurity experts on Cyber RL.
 
 - *2025.08 - 2026.3*, **KStar Research Intern**, [Kuaishou Technology](https://www.kuaishou.com/), China.
   - **Adviser**: [Jingyuan Zhang](https://scholar.google.com/citations?user=pdj-Em0AAAAJ&hl=zh-CN&oi=ao)
