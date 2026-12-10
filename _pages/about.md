@@ -16,19 +16,19 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hello! I am a forth-year PhD student in the [Language Analysis Group](https://hit-scir-la.github.io/) at [HIT-SCIR](https://ir.hit.edu.cn/main.htm), under the supervision of [Prof. Wanxiang Che](https://chewanxiang.com/) and [Assoc. Prof. Qingfu Zhu](https://ir.hit.edu.cn/2024/1021/c19599a356032/page.htm). 
+Hello! I am a final-year PhD student in the [Language Analysis Group](https://hit-scir-la.github.io/) at [HIT-SCIR](https://ir.hit.edu.cn/main.htm), under the supervision of [Prof. Wanxiang Che](https://chewanxiang.com/) and [Assoc. Prof. Qingfu Zhu](https://ir.hit.edu.cn/2024/1021/c19599a356032/page.htm).
 
 <!-- , supervised by [Houyi Li](https://scholar.google.com/citations?user=LkqxJqoAAAAJ&hl=en) and [Zili Wang](https://commencement.github.io/). -->
 
-My primary research interest is **Code Intelligence**. I focus on identifying and addressing bottlenecks across the full pipeline: Pretrain, Post-Train, Application and Acceleration of Inference. Currently, I am working on **scaling hard enough environments and tasks for Code Agents**.
+My primary research interest is **Code Intelligence**. I focus on identifying and addressing bottlenecks across the full pipeline: Pretrain, Post-Train, Application and Acceleration of Inference. Currently, I focus on **Cyber RL**, developing end-to-end agentic RL pipelines across offensive and defensive cybersecurity tasks (including **penetration testing**, **vulnerability discovery**, and **security log localization**, among others) in collaboration with cybersecurity experts.
 
-I am interest in algorithm competitions. During my undergraduate years, I participated in various programming contests and served as the president of the *Programming and Algorithms Association* and vice president of the [Federation of Student Associations](https://xsh.hrbeu.edu.cn/8746/list.htm).
+I am interested in algorithm competitions. During my undergraduate years, I participated in various programming contests and served as the president of the *Programming and Algorithms Association* and vice president of the [Federation of Student Associations](https://xsh.hrbeu.edu.cn/8746/list.htm).
 
-If you are interested in my research or potential collaborations, please feel free to reach out to me at [xzluo@ir.hit.edu.cn](xzluo@ir.hit.edu.cn) or <i class="fab fa-weixin"></i> WeChat: **15290843908** ~🎉
+If you are interested in my research or potential collaborations, please feel free to reach out to me at [xzluo@ir.hit.edu.cn](mailto:xzluo@ir.hit.edu.cn) or <i class="fab fa-weixin"></i> WeChat: **15290843908** ~🎉
 
 <div class="job-market-banner">
-<div class="job-market-title">📢 I am on the job market!</div>
-I am graduating between <span style="color: #e65100; font-weight: bold;">Dec 2026 and Jun 2027</span>, with <span style="color: #e65100; font-weight: bold;">7 first-author publications</span> at ICML (<span style="color: #e65100; font-weight: bold;">Oral</span>, Top 0.7%), ACL (<span style="color: #e65100; font-weight: bold;">Outstanding Paper</span>, Top 0.3%), ICLR, EMNLP. I am actively seeking <b>research/engineering positions</b> in LLM and Code Intelligence.
+<div class="job-market-title">📢 Hiring Interns!</div>
+We are actively recruiting <span style="color: #e65100; font-weight: bold;">research/engineering interns</span> across all areas of <span style="color: #e65100; font-weight: bold;">Cybersecurity &amp; RL</span>. If you are interested, feel free to send your CV via <a href="mailto:xzluo@ir.hit.edu.cn"><b>email</b></a> or WeChat!
 </div>
 
 # 🔥 News
@@ -80,6 +80,7 @@ I am graduating between <span style="color: #e65100; font-weight: bold;">Dec 202
 <sup>†</sup> indicates equal contribution.
 
 # 🎖 Honors and Awards
+- *2026.10* (PhD Student) National Scholarship.
 - *2026.05* ICML Oral.
 - *2025.10* Merit Student (三好学生) of Heilongjiang Province.
 - *2025.10* (PhD Student) National Scholarship.
@@ -106,10 +107,10 @@ I am graduating between <span style="color: #e65100; font-weight: bold;">Dec 202
 
 <!-- - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
-# 💻 Internships
-- *2026.04 - now*, **Top Talent Intern**, [MiniMax](https://www.minimax.io/), China.
-  - **Research Focus**: Cyber Coder for next-generation SWE agents.
-  - **Key Contributions**: Built scalable, verifiable pipelines for vulnerability-repair and PoC-generation environments, plus a unified multi-source vulnerability workflow supporting model training and evaluation.
+# 💻 Experience
+- *2026.04 - now*, **Researcher** (previously Top Talent Intern), [MiniMax](https://www.minimax.io/), China.
+  - **Research Focus**: Cyber Coder & Cyber RL for next-generation SWE/Security agents.
+  - **Key Contributions**: Built scalable, verifiable pipelines for vulnerability-repair and PoC-generation environments, and developed end-to-end agentic RL pipelines in collaboration with cybersecurity experts across offensive and defensive security tasks (including penetration testing, vulnerability discovery, and security log localization), plus a unified multi-source vulnerability workflow supporting model training and evaluation.
 
 - *2025.08 - 2026.3*, **KStar Research Intern**, [Kuaishou Technology](https://www.kuaishou.com/), China.
   - **Adviser**: [Jingyuan Zhang](https://scholar.google.com/citations?user=pdj-Em0AAAAJ&hl=zh-CN&oi=ao)
